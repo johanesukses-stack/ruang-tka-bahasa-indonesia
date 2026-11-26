@@ -1,0 +1,1961 @@
+[
+  {
+    "id": "K1-PG-01",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Catatan kebun sekolah",
+    "stimulusType": "Catatan pengamatan",
+    "stimulus": "Pak Danu menulis: “Bibit cabai dipindahkan ke persemaian setelah memiliki empat helai daun. Media tanam dijaga tetap lembap, tetapi tidak tergenang.”",
+    "prompt": "Istilah **persemaian** pada teks termasuk kosakata khusus bidang ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pertanian"
+      },
+      {
+        "id": "B",
+        "text": "Olahraga"
+      },
+      {
+        "id": "C",
+        "text": "Kesenian"
+      },
+      {
+        "id": "D",
+        "text": "Transportasi"
+      }
+    ]
+  },
+  {
+    "id": "K1-PG-02",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Jadwal pemeriksaan kesehatan",
+    "stimulusType": "Pengumuman",
+    "stimulus": "Puskesmas mengadakan pemeriksaan tekanan darah dan kadar hemoglobin bagi warga. Petugas meminta peserta datang dengan membawa kartu identitas.",
+    "prompt": "Kosakata **hemoglobin** paling tepat digunakan dalam bidang ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kesehatan"
+      },
+      {
+        "id": "B",
+        "text": "Perdagangan"
+      },
+      {
+        "id": "C",
+        "text": "Pelayaran"
+      },
+      {
+        "id": "D",
+        "text": "Arsitektur"
+      }
+    ]
+  },
+  {
+    "id": "K1-PG-03",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Berita cuaca",
+    "stimulusType": "Berita singkat",
+    "stimulus": "BMKG memperkirakan hujan lebat disertai angin kencang di wilayah pesisir. Nelayan diminta memperhatikan tinggi gelombang sebelum melaut.",
+    "prompt": "Istilah **pesisir** pada teks berarti ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "daerah pertemuan daratan dan laut"
+      },
+      {
+        "id": "B",
+        "text": "wilayah puncak pegunungan"
+      },
+      {
+        "id": "C",
+        "text": "daerah di tengah hutan"
+      },
+      {
+        "id": "D",
+        "text": "permukiman di tepi sungai"
+      }
+    ]
+  },
+  {
+    "id": "K1-PG-04",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Petunjuk aplikasi peta",
+    "stimulusType": "Petunjuk penggunaan",
+    "stimulus": "Untuk menuju lokasi, aktifkan GPS pada telepon. Aplikasi akan membaca koordinat dan menampilkan rute tercepat menuju tujuan.",
+    "prompt": "Kosakata **koordinat** dalam teks digunakan untuk menyatakan ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "letak suatu titik berdasarkan angka acuan"
+      },
+      {
+        "id": "B",
+        "text": "kecepatan kendaraan di jalan"
+      },
+      {
+        "id": "C",
+        "text": "jumlah bahan bakar kendaraan"
+      },
+      {
+        "id": "D",
+        "text": "jenis kendaraan yang digunakan"
+      }
+    ]
+  },
+  {
+    "id": "K1-PG-05",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Laporan percobaan",
+    "stimulusType": "Laporan sains",
+    "stimulus": "Kelompok Rani mengamati penguapan. Mereka mencatat bahwa air berubah menjadi uap ketika menerima energi panas dari matahari.",
+    "prompt": "Kata **penguapan** merupakan kosakata khusus dalam bidang ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ilmu pengetahuan alam"
+      },
+      {
+        "id": "B",
+        "text": "Sastra"
+      },
+      {
+        "id": "C",
+        "text": "Musik"
+      },
+      {
+        "id": "D",
+        "text": "Sejarah"
+      }
+    ]
+  },
+  {
+    "id": "K1-MCMA-01",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Petunjuk merawat tanaman",
+    "stimulusType": "Petunjuk",
+    "stimulus": "Siram tanaman secukupnya, beri pupuk kompos setiap dua minggu, dan pangkas daun yang menguning. Letakkan pot di tempat yang mendapat cahaya matahari.",
+    "prompt": "Pilih semua kosakata yang merupakan istilah khusus bidang pertanian atau budidaya tanaman.",
+    "options": [
+      {
+        "id": "A",
+        "text": "kompos"
+      },
+      {
+        "id": "B",
+        "text": "pangkas"
+      },
+      {
+        "id": "C",
+        "text": "pot"
+      },
+      {
+        "id": "D",
+        "text": "secukupnya"
+      },
+      {
+        "id": "E",
+        "text": "dua minggu"
+      }
+    ]
+  },
+  {
+    "id": "K1-MCMA-02",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Informasi pertandingan",
+    "stimulusType": "Berita olahraga",
+    "stimulus": "Wasit meniup peluit saat pertandingan dimulai. Kapten tim mengatur strategi penyerangan, sedangkan penjaga gawang bersiap menghalau tendangan lawan.",
+    "prompt": "Pilih semua istilah yang secara khusus berkaitan dengan permainan sepak bola.",
+    "options": [
+      {
+        "id": "A",
+        "text": "wasit"
+      },
+      {
+        "id": "B",
+        "text": "kapten"
+      },
+      {
+        "id": "C",
+        "text": "penjaga gawang"
+      },
+      {
+        "id": "D",
+        "text": "peluit"
+      },
+      {
+        "id": "E",
+        "text": "bersiap"
+      }
+    ]
+  },
+  {
+    "id": "K1-MCMA-03",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Laporan lalu lintas",
+    "stimulusType": "Berita transportasi",
+    "stimulus": "Petugas memeriksa arus kendaraan di simpang. Sistem lampu lalu lintas mengatur durasi fase hijau agar antrean kendaraan berkurang.",
+    "prompt": "Pilih semua istilah yang memiliki makna khusus dalam bidang transportasi atau rekayasa lalu lintas.",
+    "options": [
+      {
+        "id": "A",
+        "text": "simpang"
+      },
+      {
+        "id": "B",
+        "text": "fase hijau"
+      },
+      {
+        "id": "C",
+        "text": "antrean"
+      },
+      {
+        "id": "D",
+        "text": "kendaraan"
+      },
+      {
+        "id": "E",
+        "text": "durasi"
+      }
+    ]
+  },
+  {
+    "id": "K1-MCMA-04",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Resep makanan",
+    "stimulusType": "Resep",
+    "stimulus": "Haluskan bumbu, tumis hingga harum, lalu masukkan santan. Aduk perlahan dengan api kecil agar santan tidak pecah.",
+    "prompt": "Pilih semua kosakata yang menunjukkan tindakan atau teknik khusus dalam memasak.",
+    "options": [
+      {
+        "id": "A",
+        "text": "haluskan"
+      },
+      {
+        "id": "B",
+        "text": "tumis"
+      },
+      {
+        "id": "C",
+        "text": "santan"
+      },
+      {
+        "id": "D",
+        "text": "harum"
+      },
+      {
+        "id": "E",
+        "text": "perlahan"
+      }
+    ]
+  },
+  {
+    "id": "K1-MCMA-05",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Panduan perpustakaan",
+    "stimulusType": "Panduan layanan",
+    "stimulus": "Buku yang dikembalikan dipindai pada sistem sirkulasi. Petugas memperbarui status pinjaman dan menyusun buku pada rak sesuai nomor klasifikasi.",
+    "prompt": "Pilih semua istilah yang berkaitan khusus dengan pengelolaan perpustakaan.",
+    "options": [
+      {
+        "id": "A",
+        "text": "sirkulasi"
+      },
+      {
+        "id": "B",
+        "text": "nomor klasifikasi"
+      },
+      {
+        "id": "C",
+        "text": "rak"
+      },
+      {
+        "id": "D",
+        "text": "dipindai"
+      },
+      {
+        "id": "E",
+        "text": "petugas"
+      }
+    ]
+  },
+  {
+    "id": "K1-KAT-01",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Kosakata di kebun",
+    "stimulusType": "Daftar kosakata",
+    "stimulus": "Di kebun sekolah terdapat tanaman cabai. Siswa mengukur tinggi tanaman, menggemburkan tanah, lalu memberi pupuk organik.",
+    "prompt": "Kelompokkan kosakata berikut sebagai **kosakata umum** atau **kosakata khusus bidang pertanian**.",
+    "categoryLabels": [
+      "Kosakata umum",
+      "Kosakata khusus"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "siswa"
+      },
+      {
+        "id": "R2",
+        "text": "pupuk organik"
+      },
+      {
+        "id": "R3",
+        "text": "mengukur"
+      },
+      {
+        "id": "R4",
+        "text": "menggemburkan tanah"
+      }
+    ]
+  },
+  {
+    "id": "K1-KAT-02",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Bahasa di ruang kesehatan",
+    "stimulusType": "Daftar istilah",
+    "stimulus": "Dokter memeriksa denyut nadi pasien. Setelah itu, perawat mengukur suhu tubuh dan mencatat hasil pemeriksaan pada rekam medis.",
+    "prompt": "Tentukan apakah setiap kata merupakan kosakata umum atau istilah khusus bidang kesehatan.",
+    "categoryLabels": [
+      "Kosakata umum",
+      "Istilah khusus kesehatan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "pasien"
+      },
+      {
+        "id": "R2",
+        "text": "mencatat"
+      },
+      {
+        "id": "R3",
+        "text": "rekam medis"
+      },
+      {
+        "id": "R4",
+        "text": "hasil"
+      }
+    ]
+  },
+  {
+    "id": "K1-KAT-03",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Istilah dalam cuaca",
+    "stimulusType": "Informasi cuaca",
+    "stimulus": "Prakiraan menyebutkan tekanan udara menurun. Awan cumulonimbus tumbuh di bagian barat dan berpotensi membawa hujan lebat serta petir.",
+    "prompt": "Kelompokkan kosakata umum dan istilah khusus meteorologi.",
+    "categoryLabels": [
+      "Kosakata umum",
+      "Istilah khusus cuaca"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "tekanan udara"
+      },
+      {
+        "id": "R2",
+        "text": "bagian barat"
+      },
+      {
+        "id": "R3",
+        "text": "cumulonimbus"
+      },
+      {
+        "id": "R4",
+        "text": "hujan"
+      }
+    ]
+  },
+  {
+    "id": "K1-KAT-04",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Istilah di bengkel",
+    "stimulusType": "Dialog",
+    "stimulus": "Mekanik memeriksa karburator sepeda motor. Ia membersihkan saringan udara, kemudian mengencangkan baut menggunakan kunci pas.",
+    "prompt": "Kelompokkan kata berdasarkan penggunaannya dalam bidang otomotif.",
+    "categoryLabels": [
+      "Kosakata umum",
+      "Istilah khusus otomotif"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "karburator"
+      },
+      {
+        "id": "R2",
+        "text": "membersihkan"
+      },
+      {
+        "id": "R3",
+        "text": "saringan udara"
+      },
+      {
+        "id": "R4",
+        "text": "menggunakan"
+      }
+    ]
+  },
+  {
+    "id": "K1-KAT-05",
+    "competency": 1,
+    "competencyTitle": "Mengidentifikasi penggunaan kosakata umum dan khusus dalam berbagai bidang.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Kosakata ekonomi",
+    "stimulusType": "Berita ekonomi",
+    "stimulus": "Bank sentral mengubah suku bunga acuan. Kebijakan tersebut dapat memengaruhi biaya pinjaman dan keputusan masyarakat dalam menabung.",
+    "prompt": "Tentukan kosakata yang termasuk istilah khusus bidang ekonomi.",
+    "categoryLabels": [
+      "Kosakata umum",
+      "Istilah khusus ekonomi"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "suku bunga acuan"
+      },
+      {
+        "id": "R2",
+        "text": "masyarakat"
+      },
+      {
+        "id": "R3",
+        "text": "biaya pinjaman"
+      },
+      {
+        "id": "R4",
+        "text": "keputusan"
+      }
+    ]
+  },
+  {
+    "id": "K2-PG-01",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Benda di tepi pantai",
+    "stimulusType": "Teks deskriptif nonfiksi",
+    "stimulus": "Benda itu memiliki badan panjang dan ramping. Bagian bawahnya pipih, sedangkan bagian belakangnya dilengkapi dua dayung. Nelayan menggunakannya untuk menjangkau perairan dangkal.",
+    "prompt": "Objek yang dideskripsikan dalam teks adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "perahu kecil"
+      },
+      {
+        "id": "B",
+        "text": "jangkar kapal"
+      },
+      {
+        "id": "C",
+        "text": "jaring ikan"
+      },
+      {
+        "id": "D",
+        "text": "mercusuar"
+      }
+    ]
+  },
+  {
+    "id": "K2-PG-02",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Penjaga taman ajaib",
+    "stimulusType": "Teks fiksi",
+    "stimulus": "Di tengah taman, makhluk mungil itu mengepakkan sayap bening. Cahaya berkilau keluar dari ujung tongkatnya ketika ia menyentuh bunga yang layu.",
+    "prompt": "Objek yang paling mungkin digambarkan dalam cerita adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "peri"
+      },
+      {
+        "id": "B",
+        "text": "kupu-kupu biasa"
+      },
+      {
+        "id": "C",
+        "text": "penjaga kebun"
+      },
+      {
+        "id": "D",
+        "text": "burung pipit"
+      }
+    ]
+  },
+  {
+    "id": "K2-PG-03",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Alat di laboratorium",
+    "stimulusType": "Teks prosedur nonfiksi",
+    "stimulus": "Alat ini berupa tabung kaca tipis dengan skala angka. Ujung bawahnya menyempit dan digunakan untuk mengukur volume cairan secara teliti.",
+    "prompt": "Alat yang dimaksud adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "gelas ukur"
+      },
+      {
+        "id": "B",
+        "text": "termometer"
+      },
+      {
+        "id": "C",
+        "text": "mikroskop"
+      },
+      {
+        "id": "D",
+        "text": "kaca pembesar"
+      }
+    ]
+  },
+  {
+    "id": "K2-PG-04",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Suara dari loteng",
+    "stimulusType": "Teks fiksi",
+    "stimulus": "Setiap malam, benda itu berputar perlahan di langit-langit. Tiga bilahnya menggerakkan udara sehingga kamar yang pengap terasa lebih sejuk.",
+    "prompt": "Objek yang dimaksud dalam teks adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "kipas angin langit-langit"
+      },
+      {
+        "id": "B",
+        "text": "lampu gantung"
+      },
+      {
+        "id": "C",
+        "text": "jam dinding"
+      },
+      {
+        "id": "D",
+        "text": "ventilasi"
+      }
+    ]
+  },
+  {
+    "id": "K2-PG-05",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Pengolah sampah organik",
+    "stimulusType": "Teks informatif",
+    "stimulus": "Wadah ini memiliki beberapa lubang kecil untuk aliran udara. Sisa sayuran dan daun kering dimasukkan ke dalamnya agar terurai menjadi bahan penyubur tanah.",
+    "prompt": "Objek yang dideskripsikan adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "komposter"
+      },
+      {
+        "id": "B",
+        "text": "tempat sampah kaca"
+      },
+      {
+        "id": "C",
+        "text": "bak penampung air"
+      },
+      {
+        "id": "D",
+        "text": "lemari penyimpanan"
+      }
+    ]
+  },
+  {
+    "id": "K2-MCMA-01",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Isi tas pendaki",
+    "stimulusType": "Teks deskriptif",
+    "stimulus": "Sebelum mendaki, Lala memasukkan benda berlapis kain tebal untuk menjaga tubuh tetap hangat. Ia juga membawa alat penerang yang dapat dipasang di kepala dan botol untuk menyimpan air.",
+    "prompt": "Pilih semua objek yang sesuai dengan deskripsi dalam teks.",
+    "options": [
+      {
+        "id": "A",
+        "text": "jaket"
+      },
+      {
+        "id": "B",
+        "text": "lampu kepala"
+      },
+      {
+        "id": "C",
+        "text": "botol minum"
+      },
+      {
+        "id": "D",
+        "text": "kompas"
+      },
+      {
+        "id": "E",
+        "text": "peluit"
+      }
+    ]
+  },
+  {
+    "id": "K2-MCMA-02",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Kehidupan di kolam",
+    "stimulusType": "Teks nonfiksi",
+    "stimulus": "Di kolam, hewan ini bernapas menggunakan insang, memiliki sisik, dan bergerak dengan bantuan sirip. Beberapa jenisnya hidup berkelompok di antara tumbuhan air.",
+    "prompt": "Pilih semua ciri yang menjadi bukti bahwa objek yang dibahas adalah ikan.",
+    "options": [
+      {
+        "id": "A",
+        "text": "bernapas dengan insang"
+      },
+      {
+        "id": "B",
+        "text": "memiliki sirip"
+      },
+      {
+        "id": "C",
+        "text": "memiliki sisik"
+      },
+      {
+        "id": "D",
+        "text": "berkaki empat"
+      },
+      {
+        "id": "E",
+        "text": "berbulu tebal"
+      }
+    ]
+  },
+  {
+    "id": "K2-MCMA-03",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Ruang baca desa",
+    "stimulusType": "Teks informatif",
+    "stimulus": "Bangunan itu menyediakan koleksi bacaan untuk warga. Pengunjung dapat mencari judul melalui katalog, membaca di ruang yang tenang, atau meminjam buku dengan kartu anggota.",
+    "prompt": "Pilih semua petunjuk yang menunjukkan bahwa objek yang dibahas adalah perpustakaan.",
+    "options": [
+      {
+        "id": "A",
+        "text": "menyediakan koleksi bacaan"
+      },
+      {
+        "id": "B",
+        "text": "memiliki katalog judul"
+      },
+      {
+        "id": "C",
+        "text": "peminjaman dengan kartu anggota"
+      },
+      {
+        "id": "D",
+        "text": "menjual makanan dan minuman"
+      },
+      {
+        "id": "E",
+        "text": "memiliki lintasan lari"
+      }
+    ]
+  },
+  {
+    "id": "K2-MCMA-04",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Benda dari masa lalu",
+    "stimulusType": "Teks sejarah populer",
+    "stimulus": "Benda ini dibuat dari logam dan memiliki jarum yang bergerak mengelilingi angka. Dahulu orang menggunakannya untuk mengetahui waktu sebelum jam digital dikenal.",
+    "prompt": "Pilih semua kosakata yang menjadi petunjuk kuat untuk mengenali objek tersebut sebagai jam analog.",
+    "options": [
+      {
+        "id": "A",
+        "text": "jarum"
+      },
+      {
+        "id": "B",
+        "text": "angka pada lingkaran"
+      },
+      {
+        "id": "C",
+        "text": "menunjukkan waktu"
+      },
+      {
+        "id": "D",
+        "text": "layar sentuh"
+      },
+      {
+        "id": "E",
+        "text": "menghasilkan suara musik"
+      }
+    ]
+  },
+  {
+    "id": "K2-MCMA-05",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Ekspedisi ke hutan",
+    "stimulusType": "Teks fiksi petualangan",
+    "stimulus": "Di balik semak, tampak hewan besar berbelalai panjang. Telinganya lebar dan gadingnya melengkung. Ia mengibaskan telinga untuk mengusir panas.",
+    "prompt": "Pilih semua ciri yang dapat digunakan untuk mengenali objek sebagai gajah.",
+    "options": [
+      {
+        "id": "A",
+        "text": "belalai panjang"
+      },
+      {
+        "id": "B",
+        "text": "telinga lebar"
+      },
+      {
+        "id": "C",
+        "text": "gading melengkung"
+      },
+      {
+        "id": "D",
+        "text": "punuk tinggi"
+      },
+      {
+        "id": "E",
+        "text": "leher sangat panjang"
+      }
+    ]
+  },
+  {
+    "id": "K2-KAT-01",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Deskripsi perlengkapan",
+    "stimulusType": "Teks nonfiksi",
+    "stimulus": "Di bengkel sekolah, terdapat benda berkepala besi dan bertangkai. Benda itu digunakan untuk memukul paku. Di sebelahnya ada alat untuk memutar sekrup.",
+    "prompt": "Kelompokkan setiap deskripsi menurut objek yang paling tepat.",
+    "categoryLabels": [
+      "Palu",
+      "Obeng",
+      "Keduanya bukan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "berkepala besi dan bertangkai untuk memukul paku"
+      },
+      {
+        "id": "R2",
+        "text": "ujungnya sesuai dengan celah kepala sekrup"
+      },
+      {
+        "id": "R3",
+        "text": "digunakan untuk memukul paku masuk ke kayu"
+      }
+    ]
+  },
+  {
+    "id": "K2-KAT-02",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Hewan di sekitar rumah",
+    "stimulusType": "Teks informatif",
+    "stimulus": "Hewan pertama memiliki paruh, sayap, dan bulu. Hewan kedua memiliki kumis, cakar yang dapat ditarik, dan sering mengeong.",
+    "prompt": "Tentukan objek yang sesuai dengan setiap kumpulan ciri.",
+    "categoryLabels": [
+      "Burung",
+      "Kucing",
+      "Keduanya bukan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "berparuh dan memiliki sayap"
+      },
+      {
+        "id": "R2",
+        "text": "mengeong dan memiliki kumis"
+      },
+      {
+        "id": "R3",
+        "text": "memiliki bulu dan dapat terbang"
+      }
+    ]
+  },
+  {
+    "id": "K2-KAT-03",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Tempat pelayanan umum",
+    "stimulusType": "Teks deskriptif",
+    "stimulus": "Di satu tempat, warga mengurus dokumen kependudukan. Di tempat lain, pasien diperiksa tenaga medis. Tempat ketiga menjadi lokasi pemberangkatan kereta.",
+    "prompt": "Pasangkan setiap deskripsi dengan objek tempat yang dimaksud.",
+    "categoryLabels": [
+      "Kantor layanan kependudukan",
+      "Klinik",
+      "Stasiun"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "pasien diperiksa tenaga medis"
+      },
+      {
+        "id": "R2",
+        "text": "kereta datang dan berangkat"
+      },
+      {
+        "id": "R3",
+        "text": "warga mengurus kartu keluarga"
+      }
+    ]
+  },
+  {
+    "id": "K2-KAT-04",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Benda di langit",
+    "stimulusType": "Teks sains populer",
+    "stimulus": "Objek A memancarkan cahaya sendiri dan tampak berkelip pada malam hari. Objek B memantulkan cahaya matahari dan tampak berubah bentuk sepanjang bulan.",
+    "prompt": "Kelompokkan deskripsi berdasarkan objek langit yang tepat.",
+    "categoryLabels": [
+      "Bintang",
+      "Bulan",
+      "Keduanya bukan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "memancarkan cahaya sendiri"
+      },
+      {
+        "id": "R2",
+        "text": "memantulkan cahaya matahari"
+      },
+      {
+        "id": "R3",
+        "text": "tampak mengalami fase sabit dan purnama"
+      }
+    ]
+  },
+  {
+    "id": "K2-KAT-05",
+    "competency": 2,
+    "competencyTitle": "Mengidentifikasi objek berdasarkan kosakata yang digunakan dalam teks fiksi atau nonfiksi.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Tokoh dalam cerita",
+    "stimulusType": "Teks fiksi",
+    "stimulus": "Di sebuah desa, tokoh pertama selalu membawa keranjang dan menjual sayur di pasar. Tokoh kedua mengenakan jas putih, membawa stetoskop, dan membantu warga yang sakit.",
+    "prompt": "Tentukan tokoh yang sesuai dengan petunjuk dalam cerita.",
+    "categoryLabels": [
+      "Pedagang sayur",
+      "Dokter",
+      "Keduanya bukan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "membawa stetoskop dan memeriksa orang sakit"
+      },
+      {
+        "id": "R2",
+        "text": "menjual sayur di pasar"
+      },
+      {
+        "id": "R3",
+        "text": "membawa keranjang berisi bayam dan wortel"
+      }
+    ]
+  },
+  {
+    "id": "K3-PG-01",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Cara membuat teh jahe",
+    "stimulusType": "Teks prosedur",
+    "stimulus": "Siapkan jahe, air, dan gula. Cuci jahe lalu memarkan. Rebus jahe bersama air selama lima menit. Tuang ke gelas dan tambahkan gula secukupnya.",
+    "prompt": "Urutan ikhtisar yang paling tepat untuk prosedur tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Siapkan bahan → cuci dan memarkan jahe → rebus → sajikan dengan gula"
+      },
+      {
+        "id": "B",
+        "text": "Rebus air → sajikan → siapkan jahe → cuci jahe"
+      },
+      {
+        "id": "C",
+        "text": "Tambahkan gula → cuci jahe → siapkan gelas → buang jahe"
+      },
+      {
+        "id": "D",
+        "text": "Sajikan jahe → rebus gula → cuci gelas → memarkan air"
+      }
+    ]
+  },
+  {
+    "id": "K3-PG-02",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Ringkasan kegiatan bank sampah",
+    "stimulusType": "Teks informatif",
+    "stimulus": "Warga memilah sampah sejak dari rumah. Sampah kertas, plastik, dan logam ditimbang di bank sampah. Hasil penimbangan dicatat sebagai tabungan yang dapat diambil sesuai kesepakatan.",
+    "prompt": "Ikhtisar yang paling tepat untuk teks tersebut adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Warga memilah sampah, menyetorkannya untuk ditimbang, lalu memperoleh catatan tabungan."
+      },
+      {
+        "id": "B",
+        "text": "Bank sampah hanya menerima sampah makanan setiap hari."
+      },
+      {
+        "id": "C",
+        "text": "Warga harus membakar sampah sebelum menimbangnya."
+      },
+      {
+        "id": "D",
+        "text": "Tabungan warga dihitung berdasarkan jumlah rumah di lingkungan."
+      }
+    ]
+  },
+  {
+    "id": "K3-PG-03",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Siklus air",
+    "stimulusType": "Teks sains",
+    "stimulus": "Panas matahari menguapkan air dari laut, sungai, dan danau. Uap air naik lalu mendingin dan membentuk awan. Ketika titik-titik air semakin berat, turunlah hujan.",
+    "prompt": "Bagan urutan yang sesuai dengan teks adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penguapan → pembentukan awan → hujan"
+      },
+      {
+        "id": "B",
+        "text": "Hujan → penguapan → pembentukan awan"
+      },
+      {
+        "id": "C",
+        "text": "Pembentukan awan → hujan → penguapan"
+      },
+      {
+        "id": "D",
+        "text": "Penguapan → hujan → pembentukan awan"
+      }
+    ]
+  },
+  {
+    "id": "K3-PG-04",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Perjalanan surat",
+    "stimulusType": "Teks eksplanasi",
+    "stimulus": "Surat dimasukkan ke kotak pos. Petugas mengambil dan menyortir surat berdasarkan tujuan. Surat dibawa ke kantor wilayah, kemudian kurir mengantarkannya ke alamat penerima.",
+    "prompt": "Pernyataan yang tepat sebagai ikhtisar alur pengiriman surat adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surat dikumpulkan, disortir, dikirim ke wilayah tujuan, lalu diantar kurir."
+      },
+      {
+        "id": "B",
+        "text": "Surat diantar kurir sebelum dimasukkan ke kotak pos."
+      },
+      {
+        "id": "C",
+        "text": "Surat disortir setelah diterima oleh penerima."
+      },
+      {
+        "id": "D",
+        "text": "Surat hanya melewati satu petugas tanpa proses pengelompokan."
+      }
+    ]
+  },
+  {
+    "id": "K3-PG-05",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Informasi panen",
+    "stimulusType": "Teks laporan",
+    "stimulus": "Kelompok tani memanen 120 kilogram tomat pada Senin. Pada Selasa, hasil panen mencapai 150 kilogram. Sebanyak 30 kilogram tomat yang matang dikirim ke pasar, sedangkan sisanya disimpan di ruang pendingin.",
+    "prompt": "Bagan ringkas yang paling tepat untuk mengelompokkan informasi hasil panen adalah ....",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hari dan hasil panen: Senin 120 kg; Selasa 150 kg. Distribusi: 30 kg dikirim ke pasar; sisanya disimpan."
+      },
+      {
+        "id": "B",
+        "text": "Panen Senin dan Selasa seluruhnya dikirim ke pasar."
+      },
+      {
+        "id": "C",
+        "text": "Tomat disimpan dahulu, kemudian baru dipanen pada hari berikutnya."
+      },
+      {
+        "id": "D",
+        "text": "Hasil panen hanya dicatat berdasarkan jumlah petani."
+      }
+    ]
+  },
+  {
+    "id": "K3-MCMA-01",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Persiapan kunjungan museum",
+    "stimulusType": "Teks pengumuman",
+    "stimulus": "Kelas VI akan mengunjungi museum pada Kamis. Siswa berkumpul pukul 07.00 di halaman sekolah. Mereka wajib mengenakan seragam olahraga dan membawa bekal serta alat tulis untuk mencatat hasil pengamatan.",
+    "prompt": "Pilih semua informasi yang tepat dimasukkan ke dalam bagan persiapan kunjungan.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waktu kegiatan: Kamis"
+      },
+      {
+        "id": "B",
+        "text": "Tempat berkumpul: halaman sekolah"
+      },
+      {
+        "id": "C",
+        "text": "Pukul berkumpul: 07.00"
+      },
+      {
+        "id": "D",
+        "text": "Semua siswa harus membeli tiket sendiri di museum"
+      },
+      {
+        "id": "E",
+        "text": "Perlengkapan: bekal dan alat tulis"
+      }
+    ]
+  },
+  {
+    "id": "K3-MCMA-02",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Proses daur ulang kertas",
+    "stimulusType": "Teks prosedur",
+    "stimulus": "Kertas bekas disobek kecil-kecil lalu direndam. Setelah lunak, kertas diblender dengan air hingga menjadi bubur. Bubur diratakan pada saringan, dipres, kemudian dijemur sampai kering.",
+    "prompt": "Pilih semua langkah pokok yang harus muncul dalam bagan proses daur ulang kertas.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Merendam kertas setelah disobek"
+      },
+      {
+        "id": "B",
+        "text": "Membuat bubur kertas"
+      },
+      {
+        "id": "C",
+        "text": "Meratakan dan mengepres bubur"
+      },
+      {
+        "id": "D",
+        "text": "Mengecat kertas sebelum direndam"
+      },
+      {
+        "id": "E",
+        "text": "Menjemur hasil cetakan"
+      }
+    ]
+  },
+  {
+    "id": "K3-MCMA-03",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Manfaat ruang terbuka hijau",
+    "stimulusType": "Teks informatif",
+    "stimulus": "Ruang terbuka hijau menjadi tempat bermain dan berolahraga. Pepohonan memberi keteduhan, membantu menyerap air hujan, serta menjadi habitat bagi burung dan serangga.",
+    "prompt": "Pilih semua gagasan yang layak menjadi cabang utama bagan manfaat ruang terbuka hijau.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sarana rekreasi dan olahraga"
+      },
+      {
+        "id": "B",
+        "text": "Memberi keteduhan"
+      },
+      {
+        "id": "C",
+        "text": "Membantu penyerapan air"
+      },
+      {
+        "id": "D",
+        "text": "Habitat bagi satwa kecil"
+      },
+      {
+        "id": "E",
+        "text": "Tempat menyimpan kendaraan pribadi"
+      }
+    ]
+  },
+  {
+    "id": "K3-MCMA-04",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Jadwal piket kelas",
+    "stimulusType": "Tabel informasi",
+    "stimulus": "Senin: menyapu dan merapikan meja. Selasa: membersihkan papan tulis dan jendela. Rabu: menyiram tanaman. Kamis: menghapus papan tulis dan merapikan pojok baca.",
+    "prompt": "Pilih semua pernyataan yang benar ketika informasi disusun kembali dalam tabel jadwal piket.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kegiatan menyapu dilakukan pada Senin."
+      },
+      {
+        "id": "B",
+        "text": "Menyiram tanaman dilakukan pada Rabu."
+      },
+      {
+        "id": "C",
+        "text": "Membersihkan jendela tercantum pada Selasa."
+      },
+      {
+        "id": "D",
+        "text": "Pojok baca dirapikan pada Rabu."
+      },
+      {
+        "id": "E",
+        "text": "Papan tulis dibersihkan pada Selasa dan dihapus pada Kamis."
+      }
+    ]
+  },
+  {
+    "id": "K3-MCMA-05",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Tahapan pembuatan kompos",
+    "stimulusType": "Teks eksplanasi",
+    "stimulus": "Sampah daun dicacah agar lebih kecil. Bahan dicampur dengan tanah dan sedikit air, lalu dimasukkan ke wadah berlubang. Campuran diaduk secara berkala hingga berubah menjadi kompos berwarna gelap dan berbau tanah.",
+    "prompt": "Pilih semua informasi yang perlu dipertahankan dalam ikhtisar proses pembuatan kompos.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daun dicacah"
+      },
+      {
+        "id": "B",
+        "text": "Bahan dicampur dengan tanah dan air"
+      },
+      {
+        "id": "C",
+        "text": "Campuran disimpan dalam wadah berlubang"
+      },
+      {
+        "id": "D",
+        "text": "Campuran diaduk berkala"
+      },
+      {
+        "id": "E",
+        "text": "Kompos langsung jadi setelah satu menit"
+      }
+    ]
+  },
+  {
+    "id": "K3-KAT-01",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Bagan kegiatan sekolah",
+    "stimulusType": "Teks pengumuman",
+    "stimulus": "Pada Jumat, siswa mengikuti kerja bakti di taman sekolah. Mereka membawa sarung tangan dan kantong sampah. Setelah membersihkan taman, siswa memilah sampah yang terkumpul.",
+    "prompt": "Masukkan setiap informasi ke bagian bagan yang sesuai.",
+    "categoryLabels": [
+      "Waktu",
+      "Tempat",
+      "Perlengkapan",
+      "Langkah/kegiatan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "Jumat"
+      },
+      {
+        "id": "R2",
+        "text": "taman sekolah"
+      },
+      {
+        "id": "R3",
+        "text": "sarung tangan dan kantong sampah"
+      },
+      {
+        "id": "R4",
+        "text": "memilah sampah setelah membersihkan"
+      }
+    ]
+  },
+  {
+    "id": "K3-KAT-02",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Menyusun ringkasan laporan",
+    "stimulusType": "Teks laporan",
+    "stimulus": "Pengamatan dilakukan selama tiga hari di kebun. Tanaman A tumbuh 2 cm, tanaman B tumbuh 3 cm, dan tanaman C tumbuh 1 cm. Tanaman B mengalami pertumbuhan tertinggi.",
+    "prompt": "Kelompokkan bagian informasi yang tepat untuk menyusun ikhtisar laporan.",
+    "categoryLabels": [
+      "Waktu pengamatan",
+      "Data hasil",
+      "Kesimpulan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "selama tiga hari"
+      },
+      {
+        "id": "R2",
+        "text": "A 2 cm; B 3 cm; C 1 cm"
+      },
+      {
+        "id": "R3",
+        "text": "tanaman B tumbuh paling tinggi"
+      }
+    ]
+  },
+  {
+    "id": "K3-KAT-03",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Bagan cara menggunakan kompas",
+    "stimulusType": "Teks prosedur",
+    "stimulus": "Pegang kompas secara mendatar. Tunggu jarum berhenti bergerak. Putar badan hingga tanda utara pada kompas searah dengan jarum, lalu tentukan arah tujuan.",
+    "prompt": "Tentukan fungsi setiap informasi dalam bagan prosedur.",
+    "categoryLabels": [
+      "Persiapan/posisi",
+      "Menunggu alat stabil",
+      "Menyesuaikan arah",
+      "Menentukan tujuan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "memegang kompas mendatar"
+      },
+      {
+        "id": "R2",
+        "text": "menunggu jarum berhenti"
+      },
+      {
+        "id": "R3",
+        "text": "menyamakan tanda utara dengan jarum"
+      },
+      {
+        "id": "R4",
+        "text": "menentukan arah perjalanan"
+      }
+    ]
+  },
+  {
+    "id": "K3-KAT-04",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Ringkasan program membaca",
+    "stimulusType": "Teks program",
+    "stimulus": "Program membaca berlangsung selama satu bulan di perpustakaan. Setiap siswa membaca satu buku per minggu dan menuliskan judul serta kesan pada jurnal. Pada akhir bulan, guru memilih jurnal paling lengkap.",
+    "prompt": "Kelompokkan informasi ke dalam bagian ikhtisar program.",
+    "categoryLabels": [
+      "Lama program",
+      "Kegiatan peserta",
+      "Catatan yang dibuat",
+      "Penutup/evaluasi"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "satu bulan"
+      },
+      {
+        "id": "R2",
+        "text": "membaca satu buku setiap minggu"
+      },
+      {
+        "id": "R3",
+        "text": "judul dan kesan pada jurnal"
+      },
+      {
+        "id": "R4",
+        "text": "pemilihan jurnal paling lengkap"
+      }
+    ]
+  },
+  {
+    "id": "K3-KAT-05",
+    "competency": 3,
+    "competencyTitle": "Menyusun kembali informasi dari teks dalam bentuk ikhtisar/bagan.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Ikhtisar perjalanan air",
+    "stimulusType": "Teks sains",
+    "stimulus": "Air hujan meresap ke dalam tanah dan sebagian mengalir ke sungai. Air di sungai menuju laut. Panas matahari menguapkan air laut dan siklus berulang.",
+    "prompt": "Klasifikasikan setiap informasi ke bagian bagan siklus yang tepat.",
+    "categoryLabels": [
+      "Air masuk ke tanah",
+      "Aliran permukaan",
+      "Berkumpul di laut",
+      "Penguapan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "air hujan meresap ke tanah"
+      },
+      {
+        "id": "R2",
+        "text": "air mengalir ke sungai"
+      },
+      {
+        "id": "R3",
+        "text": "sungai mengalir menuju laut"
+      },
+      {
+        "id": "R4",
+        "text": "panas matahari menguapkan air laut"
+      }
+    ]
+  },
+  {
+    "id": "K4-PG-01",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Pengumuman kerja bakti",
+    "stimulusType": "Pengumuman",
+    "stimulus": "Kerja bakti lingkungan akan dilaksanakan pada Minggu, 8 Desember, pukul 07.00. Warga berkumpul di balai RT dan diminta membawa alat kebersihan masing-masing.",
+    "prompt": "Di manakah warga berkumpul sebelum kerja bakti?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Di balai RT"
+      },
+      {
+        "id": "B",
+        "text": "Di lapangan sekolah"
+      },
+      {
+        "id": "C",
+        "text": "Di pos kesehatan"
+      },
+      {
+        "id": "D",
+        "text": "Di halaman pasar"
+      }
+    ]
+  },
+  {
+    "id": "K4-PG-02",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Jadwal layanan perpustakaan",
+    "stimulusType": "Informasi layanan",
+    "stimulus": "Perpustakaan desa buka Senin sampai Jumat pukul 08.00–15.00. Pada Sabtu, layanan dibuka pukul 08.00–12.00. Perpustakaan tutup setiap Minggu dan hari libur nasional.",
+    "prompt": "Sampai pukul berapa perpustakaan melayani pengunjung pada hari Sabtu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12.00"
+      },
+      {
+        "id": "B",
+        "text": "15.00"
+      },
+      {
+        "id": "C",
+        "text": "08.00"
+      },
+      {
+        "id": "D",
+        "text": "17.00"
+      }
+    ]
+  },
+  {
+    "id": "K4-PG-03",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Berita penanaman pohon",
+    "stimulusType": "Berita",
+    "stimulus": "Sebanyak 45 bibit pohon ditanam oleh siswa kelas VI di halaman belakang sekolah pada Selasa pagi. Kegiatan tersebut didampingi petugas dari dinas lingkungan hidup.",
+    "prompt": "Berapa jumlah bibit pohon yang ditanam?",
+    "options": [
+      {
+        "id": "A",
+        "text": "45 bibit"
+      },
+      {
+        "id": "B",
+        "text": "54 bibit"
+      },
+      {
+        "id": "C",
+        "text": "40 bibit"
+      },
+      {
+        "id": "D",
+        "text": "50 bibit"
+      }
+    ]
+  },
+  {
+    "id": "K4-PG-04",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Informasi lomba membaca",
+    "stimulusType": "Surat edaran",
+    "stimulus": "Lomba membaca puisi diikuti perwakilan kelas IV, V, dan VI. Setiap kelas mengirimkan dua peserta. Pendaftaran ditutup pada 10 Januari melalui wali kelas.",
+    "prompt": "Melalui siapa peserta melakukan pendaftaran?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wali kelas"
+      },
+      {
+        "id": "B",
+        "text": "Kepala perpustakaan"
+      },
+      {
+        "id": "C",
+        "text": "Petugas keamanan"
+      },
+      {
+        "id": "D",
+        "text": "Ketua komite"
+      }
+    ]
+  },
+  {
+    "id": "K4-PG-05",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "single",
+    "typeLabel": "Pilihan ganda sederhana",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Catatan perjalanan",
+    "stimulusType": "Catatan harian",
+    "stimulus": "Rombongan berangkat dari sekolah pukul 06.30. Setelah menempuh perjalanan selama satu jam, bus tiba di museum pukul 07.30. Kegiatan pengamatan dimulai setengah jam kemudian.",
+    "prompt": "Pukul berapa kegiatan pengamatan dimulai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "08.00"
+      },
+      {
+        "id": "B",
+        "text": "07.30"
+      },
+      {
+        "id": "C",
+        "text": "08.30"
+      },
+      {
+        "id": "D",
+        "text": "06.30"
+      }
+    ]
+  },
+  {
+    "id": "K4-MCMA-01",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Informasi bazar buku",
+    "stimulusType": "Poster kegiatan",
+    "stimulus": "BAZAR BUKU SEKOLAH. Sabtu, 15 Februari, pukul 08.00–12.00 di aula sekolah. Tersedia buku cerita, ensiklopedia anak, dan alat tulis. Pembayaran dapat dilakukan secara tunai atau nontunai.",
+    "prompt": "Pilih semua informasi yang dinyatakan secara langsung pada poster.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bazar berlangsung pada Sabtu, 15 Februari."
+      },
+      {
+        "id": "B",
+        "text": "Lokasi bazar di aula sekolah."
+      },
+      {
+        "id": "C",
+        "text": "Pengunjung dapat membayar tunai atau nontunai."
+      },
+      {
+        "id": "D",
+        "text": "Bazar berlangsung sampai pukul 15.00."
+      },
+      {
+        "id": "E",
+        "text": "Tersedia buku cerita dan ensiklopedia anak."
+      }
+    ]
+  },
+  {
+    "id": "K4-MCMA-02",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Laporan kegiatan olahraga",
+    "stimulusType": "Berita sekolah",
+    "stimulus": "Pada Rabu pagi, 32 siswa mengikuti senam bersama di lapangan. Kegiatan dimulai pukul 07.15 dan dipandu guru olahraga. Setelah senam, siswa melakukan peregangan selama sepuluh menit.",
+    "prompt": "Pilih semua pernyataan yang sesuai dengan informasi tersurat.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kegiatan dilaksanakan pada Rabu pagi."
+      },
+      {
+        "id": "B",
+        "text": "Jumlah peserta adalah 32 siswa."
+      },
+      {
+        "id": "C",
+        "text": "Kegiatan dipandu guru olahraga."
+      },
+      {
+        "id": "D",
+        "text": "Peregangan dilakukan sebelum senam."
+      },
+      {
+        "id": "E",
+        "text": "Senam dimulai pukul 07.15."
+      }
+    ]
+  },
+  {
+    "id": "K4-MCMA-03",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Informasi penyaluran bantuan",
+    "stimulusType": "Pengumuman",
+    "stimulus": "Bantuan perlengkapan sekolah dibagikan kepada 60 siswa pada Senin, 3 Maret. Penerima mengambil paket di ruang tata usaha dengan menunjukkan kartu pelajar. Pembagian berlangsung pukul 09.00–11.00.",
+    "prompt": "Pilih semua informasi yang benar-benar tercantum dalam pengumuman.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bantuan diberikan kepada 60 siswa."
+      },
+      {
+        "id": "B",
+        "text": "Pengambilan dilakukan di ruang tata usaha."
+      },
+      {
+        "id": "C",
+        "text": "Penerima menunjukkan kartu pelajar."
+      },
+      {
+        "id": "D",
+        "text": "Pembagian berlangsung selama empat jam."
+      },
+      {
+        "id": "E",
+        "text": "Pembagian dilakukan pada 3 Maret."
+      }
+    ]
+  },
+  {
+    "id": "K4-MCMA-04",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Informasi kebun sekolah",
+    "stimulusType": "Laporan pengamatan",
+    "stimulus": "Kebun sekolah memiliki 12 bedeng. Enam bedeng ditanami bayam, empat bedeng ditanami kangkung, dan dua bedeng ditanami sawi. Penyiraman dilakukan setiap pagi oleh petugas piket.",
+    "prompt": "Pilih semua pernyataan yang sesuai dengan data dalam teks.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jumlah seluruh bedeng adalah 12."
+      },
+      {
+        "id": "B",
+        "text": "Bayam ditanam pada enam bedeng."
+      },
+      {
+        "id": "C",
+        "text": "Kangkung ditanam pada empat bedeng."
+      },
+      {
+        "id": "D",
+        "text": "Sawi ditanam pada empat bedeng."
+      },
+      {
+        "id": "E",
+        "text": "Penyiraman dilakukan setiap pagi."
+      }
+    ]
+  },
+  {
+    "id": "K4-MCMA-05",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "mcma",
+    "typeLabel": "Pilihan ganda kompleks (MCMA)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Pengiriman paket",
+    "stimulusType": "Pesan layanan",
+    "stimulus": "Paket atas nama Nisa dikirim dari Yogyakarta pada 6 April. Berat paket tercatat 2,5 kilogram. Nomor pelacakan dapat digunakan untuk memeriksa posisi paket melalui situs layanan pengiriman.",
+    "prompt": "Pilih semua informasi yang dinyatakan secara eksplisit.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paket dikirim dari Yogyakarta."
+      },
+      {
+        "id": "B",
+        "text": "Pengiriman tercatat pada 6 April."
+      },
+      {
+        "id": "C",
+        "text": "Berat paket 2,5 kilogram."
+      },
+      {
+        "id": "D",
+        "text": "Paket pasti tiba pada hari yang sama."
+      },
+      {
+        "id": "E",
+        "text": "Nomor pelacakan dapat digunakan untuk memeriksa posisi paket."
+      }
+    ]
+  },
+  {
+    "id": "K4-KAT-01",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Mudah",
+    "stimulusTitle": "Rincian jadwal pentas",
+    "stimulusType": "Pengumuman",
+    "stimulus": "Pentas seni dilaksanakan Jumat, 21 Juni, di aula madrasah. Acara dimulai pukul 09.00. Siswa kelas VI menampilkan drama, sedangkan kelas V membawakan tari daerah.",
+    "prompt": "Kelompokkan informasi tersurat berdasarkan jenisnya.",
+    "categoryLabels": [
+      "Waktu/tanggal",
+      "Tempat",
+      "Pelaku",
+      "Penampilan"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "Jumat, 21 Juni pukul 09.00"
+      },
+      {
+        "id": "R2",
+        "text": "aula madrasah"
+      },
+      {
+        "id": "R3",
+        "text": "siswa kelas VI"
+      },
+      {
+        "id": "R4",
+        "text": "drama"
+      }
+    ]
+  },
+  {
+    "id": "K4-KAT-02",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Rincian perjalanan bus",
+    "stimulusType": "Tiket perjalanan",
+    "stimulus": "Bus Sinar Pagi berangkat dari Terminal Giwangan menuju Magelang pada pukul 10.15. Nomor kursi penumpang adalah 12A. Perjalanan dijadwalkan tiba pukul 12.00.",
+    "prompt": "Tentukan kategori informasi untuk setiap rincian tiket.",
+    "categoryLabels": [
+      "Nama/identitas layanan",
+      "Asal atau tujuan",
+      "Waktu",
+      "Nomor tempat duduk"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "Bus Sinar Pagi"
+      },
+      {
+        "id": "R2",
+        "text": "Terminal Giwangan menuju Magelang"
+      },
+      {
+        "id": "R3",
+        "text": "pukul 10.15 dan tiba 12.00"
+      },
+      {
+        "id": "R4",
+        "text": "12A"
+      }
+    ]
+  },
+  {
+    "id": "K4-KAT-03",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sedang",
+    "stimulusTitle": "Data lomba kelas",
+    "stimulusType": "Laporan lomba",
+    "stimulus": "Lomba kebersihan diikuti 8 kelas. Kelas VI-B memperoleh nilai 92 dan menjadi juara pertama. Pengumuman pemenang dilakukan di halaman sekolah pada Jumat siang.",
+    "prompt": "Kelompokkan setiap informasi ke dalam kategori yang tepat.",
+    "categoryLabels": [
+      "Jumlah peserta",
+      "Hasil/nilai",
+      "Pemenang",
+      "Tempat/waktu pengumuman"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "8 kelas"
+      },
+      {
+        "id": "R2",
+        "text": "nilai 92"
+      },
+      {
+        "id": "R3",
+        "text": "kelas VI-B"
+      },
+      {
+        "id": "R4",
+        "text": "halaman sekolah pada Jumat siang"
+      }
+    ]
+  },
+  {
+    "id": "K4-KAT-04",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Data peminjaman buku",
+    "stimulusType": "Catatan perpustakaan",
+    "stimulus": "Pada bulan Mei, siswa kelas VI meminjam 75 buku. Buku cerita dipinjam sebanyak 40 eksemplar, buku pengetahuan 25 eksemplar, dan majalah 10 eksemplar.",
+    "prompt": "Tentukan kategori untuk setiap informasi yang dicatat.",
+    "categoryLabels": [
+      "Waktu",
+      "Jumlah keseluruhan",
+      "Jenis dan jumlah koleksi"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "bulan Mei"
+      },
+      {
+        "id": "R2",
+        "text": "75 buku"
+      },
+      {
+        "id": "R3",
+        "text": "buku cerita 40 eksemplar"
+      },
+      {
+        "id": "R4",
+        "text": "buku pengetahuan 25 eksemplar dan majalah 10 eksemplar"
+      }
+    ]
+  },
+  {
+    "id": "K4-KAT-05",
+    "competency": 4,
+    "competencyTitle": "Mengidentifikasi informasi tersurat dalam teks.",
+    "type": "category",
+    "typeLabel": "Pilihan ganda kompleks (kategori)",
+    "difficulty": "Sulit",
+    "stimulusTitle": "Rincian pemeriksaan kesehatan",
+    "stimulusType": "Kartu pemeriksaan",
+    "stimulus": "Pemeriksaan dilakukan di UKS pada Selasa, 9 Juli. Petugas mencatat tinggi badan 145 cm dan berat badan 38 kg milik Rafi. Pemeriksaan dimulai pukul 08.30.",
+    "prompt": "Kelompokkan informasi berdasarkan kategori yang sesuai.",
+    "categoryLabels": [
+      "Tempat dan tanggal",
+      "Pelaku/individu",
+      "Hasil pengukuran",
+      "Waktu mulai"
+    ],
+    "rows": [
+      {
+        "id": "R1",
+        "text": "UKS pada Selasa, 9 Juli"
+      },
+      {
+        "id": "R2",
+        "text": "Rafi"
+      },
+      {
+        "id": "R3",
+        "text": "tinggi 145 cm dan berat 38 kg"
+      },
+      {
+        "id": "R4",
+        "text": "pukul 08.30"
+      }
+    ]
+  }
+]
